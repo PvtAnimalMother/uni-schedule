@@ -1,0 +1,58 @@
+import type { UserWithPassword } from '@/types';
+
+export const users: UserWithPassword[] = [
+  {
+    id: 'admin-001',
+    login: 'admin',
+    password: 'admin123',
+    name: 'Администратор системы',
+    role: 'admin',
+    groupId: null,
+    contact: 'admin@uni.edu',
+  },
+  {
+    id: 'student-001',
+    login: 'ivanov',
+    password: 'test123',
+    name: 'Иванов Алексей Дмитриевич',
+    role: 'student',
+    groupId: 'group-001',
+    contact: 'ivanov@mail.ru',
+  },
+  {
+    id: 'student-002',
+    login: 'petrova',
+    password: 'test123',
+    name: 'Петрова Мария Сергеевна',
+    role: 'student',
+    groupId: 'group-001',
+    contact: 'petrova@mail.ru',
+  },
+  {
+    id: 'student-003',
+    login: 'sidorov',
+    password: 'test123',
+    name: 'Сидоров Кирилл Андреевич',
+    role: 'student',
+    groupId: 'group-001',
+    contact: 'sidorov@mail.ru',
+  },
+  {
+    id: 'student-004',
+    login: 'kozlova',
+    password: 'test123',
+    name: 'Козлова Анна Игоревна',
+    role: 'student',
+    groupId: 'group-001',
+    contact: 'kozlova@mail.ru',
+  },
+  {
+    id: 'student-005',
+    login: 'novikov',
+    password: 'test123',
+    name: 'Новиков Данил Петрович',
+    role: 'student',
+    groupId: 'group-002',
+    contact: 'novikov@mail.ru',
+  },
+];
